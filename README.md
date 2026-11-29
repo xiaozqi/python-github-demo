@@ -46,5 +46,6 @@ python3 main.py --interactive
 Student : Alice
 Scores  : 92, 88, 95
 Average : 91.67
+Highest : 95.00
 Grade   : A
 ```

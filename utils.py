@@ -29,5 +29,6 @@ def build_report(name, scores):
         "Student : {}".format(name),
         "Scores  : {}".format(score_text),
         "Average : {:.2f}".format(average),
+        "Highest : {:.2f}".format(max(scores)),
         "Grade   : {}".format(grade_for(average)),
     ])
