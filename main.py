@@ -7,7 +7,7 @@ import sys
 
 from utils import build_report
 
-SAMPLE_NAME = "zhangsan"
+SAMPLE_NAME = "xichangxueyuan"
 SAMPLE_SCORES = [92, 88, 95]
 
 
